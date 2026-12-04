@@ -1066,42 +1066,131 @@ export const productsDB: Record<string, any> = {
 
     // Layer 3: Main Upholstery / Seat
     upholstery: [
-      { name: "Teal", hex: "#3ab3c4", image: "/gallery/main.png" },
-      { name: "Royal Green", hex: "#01550c", image: "/colors/greenn.png" },
-      { name: "Royal Red", hex: "#9b0000", image: "/colors/redd.png" },
-      { name: "Ivory", hex: "#fff7d2", image: "/colors/ivo.png" }
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#7f939a",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796306895/bubble-1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796306895/bubble-1.avif", label: "Front Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796305046/bubble-2.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796305048/bubble-3.avif", label: "Back View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796305051/bubble-4.avif", label: "Living Room", category: "Interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#7b051e",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796306074/bubble-red.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307278/bubble-reds.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307275/bubble-redb.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Royal Green",
+        hex: "#053e2d",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370543/royalgreen_3.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370542/royalgreen_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370542/royalgreen_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Sage Green",
+        hex: "#53615c",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370535/dgreen_2.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370536/dgreen_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370535/dgreen_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Light Sage",
+        hex: "#7d8678",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370538/lgreen_2.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370539/lgreen_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370536/lgreen_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Rose",
+        hex: "#ae736e",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370540/pink_3.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370539/pink_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370539/pink_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Plum",
+        hex: "#663b43",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370541/plum_3.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370541/plum_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370540/plum_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Cocoa",
+        hex: "#855e4b",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370535/cocoa_2.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370535/cocoa_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370535/cocoa_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Ivory",
+        hex: "#e1d4cb",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370536/ivory_3.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370536/ivory_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796370536/ivory_1.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
     ],
-
-    // Layer 4: Metallic Rims / Armrest Accents (Optional)
-    // rims: [
-    //   { name: "Champagne Brass", hex: "#d4af37", image: "/images/sofa/rim-brass.png" },
-    //   { name: "Dark Gunmetal", hex: "#2a2d34", image: "/images/sofa/rim-gunmetal.png" },
-    //   { name: "Rose Gold", hex: "#b76e79", image: "/images/sofa/rim-rosegold.png" }
-    // ],
-
-    // Layer 5: Throw Pillows (Removable via Show/Hide toggle)
-    pillows: [
-      { name: "teal", hex: "#08898d", image: "/gallery/teal_pillow.png" },
-      { name: "white", hex: "#fff3f0", image: "/gallery/whitegreen_pillow.png" },
-      // { name: "Boucle - Pearl", hex: "#e5e3de", image: "/images/sofa/pillows-pearl.png" }
-    ],
-
-    // Layer 6: Pillow Belts (Removable, and automatically hides if Pillows are hidden)
-    // pillowBelts: [
-    //   { name: "Sage Leather", hex: "#7a8a76", image: "/images/sofa/belt-sage.png" },
-    //   { name: "Saddle Tan Leather", hex: "#8b5a2b", image: "/images/sofa/belt-tan.png" },
-    //   { name: "Onyx Black Leather", hex: "#1c1c1c", image: "/images/sofa/belt-black.png" }
-    // ],
-
-    dimensions: {
-      metric: "W. 250 x H. 82 x D. 115 cm",
-      imperial: "98.4\"w x 32.3\"h x 45.3\"d",
-      list: [
-        "Width: 250 cm (98.4\")",
-        "Height: 82 cm (32.3\")",
-        "Depth: 115 cm (45.3\")"
-      ]
-    },
     details: "Bespoke curved silhouette featuring customizable woven base, metallic trim accents, and modular bolster cushions with leather belt detailing."
   },
 
@@ -1114,20 +1203,119 @@ export const productsDB: Record<string, any> = {
     designer: "FurnWalk Studio",
     baseImage: "colors/2yellow.png",
     upholstery: [
-      { name: "Boucle - Pearl", hex: "#ffc32d", image: "/colors/2yellow.png" },
-      { name: "Boucle - Charcoal", hex: "#1f581f", image: "/colors/2green.png" },
-      { name: "Boucle - Olive", hex: "#AE8882", image: "/colors/2pink.png" },
-      { name: "Boucle - Royal Red", hex: "#643C45", image: "/colors/2magenta.png" }
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#cea663",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307976/mah-1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796306895/bubble-1.avif", label: "Front Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307979/mah-2.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307983/mah-3.avif", label: "Back View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307986/mah-4.avif", label: "Living Room", category: "Interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Sage Green",
+        hex: "#50594b",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-dgreen_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392422/mah-dgreen_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392422/mah-dgreen_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Light Green",
+        hex: "#8e8c73",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392422/mah-lgreen_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392422/mah-lgreen_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392422/mah-lgreen_2.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Blue",
+        hex: "#435a61",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-blue_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-blue_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-blue_2.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Plum",
+        hex: "#6a4042",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392425/mah-plum_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392426/mah-plum_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392426/mah-plum_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Rose",
+        hex: "#9a7568",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392424/mah-pink_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392425/mah-pink_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392425/mah-pink_2.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Cocoa",
+        hex: "#816d5a",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-brown_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-brown_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392421/mah-brown_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Orange",
+        hex: "#8c5d44",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392423/mah-orange_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392424/mah-orange_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796392424/mah-orange_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+
     ],
-    pillows: [
-      { name: "Velvet - Rust", hex: "#3c850c", image: "/images/sofa/pillow-rust.png" },
-      { name: "Velvet - Sage", hex: "#643C45", image: "/images/sofa/pillow-sage.png" }
-    ],
-    dimensions: {
-      metric: "W. 240 x H. 80 x D. 110 cm",
-      imperial: "94.5\"w x 31.5\"h x 43.3\"d",
-      list: ["Width: 240 cm", "Height: 80 cm", "Depth: 110 cm"]
-    },
     details: "Fully customizable modular sofa system."
   },
   "meridian": {
@@ -1168,7 +1356,7 @@ export const productsDB: Record<string, any> = {
     type: "Curved 3-Seat Sofa",
     designer: "Sacha Lakic",
     upholstery: [
-      { name: "Rosy Brown", hex: "#AE8882", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795787968/verio_1.png" },
+      { name: "Early Frost", hex: "#DBD8D1", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795787968/verio_1.png" },
       { name: "Rosy Brown", hex: "#AE8882", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795787968/verio_2.png" },
       { name: "Sage Green", hex: " #85917E", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795787971/verio_3.png" },
       { name: "Taupe", hex: "#78675B", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795787973/verio_4.png" },
@@ -1237,27 +1425,59 @@ export const productsDB: Record<string, any> = {
     name: "Onsa",
     type: "Curved 3-Seat Sofa",
     designer: "Sacha Lakic",
-    images: [
-      "/Catalogue Images/Sofa Sets/ci6.jpg",
-      "/gallery/g9.jpg",
-      "/gallery/g10.jpg",
-      "/Secondary/006.jpg"
+    baseImage: "/Catalogue Images/Sofa Sets/ci6.jpg",
+
+    upholstery: [
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#76939e",
+        image: "/Catalogue Images/Sofa Sets/ci6.jpg",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "/gallery/g9.jpg", label: "Side Profile", category: "angle" },
+          { url: "/gallery/g10.jpg", label: "Back View", category: "angle" },
+          { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#e5e3de",
+        image: "/variants/onsa/test.png",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "/variants/onsa/test.png", label: "Side Profile", category: "angle" },
+          { url: "/variants/onsa/test.png", label: "Back View", category: "angle" },
+          { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Velvet - Deep Emerald",
+        hex: "#23423c",
+        image: "/variants/onsa/tes.png",
+        gallery: [
+          { url: "/variants/onsa/tes.png", label: "Side Profile", category: "angle" },
+          { url: "/images/sofa/emerald-back.jpg", label: "Back View", category: "angle" },
+          { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
     ],
-    swatches: [
-      { name: "Techno 2D - Yellow", hex: "#dcb935" },
-      { name: "Techno 3D - Cobalt", hex: "#2b4a78" },
-      { name: "Techno 4D - Graphite", hex: "#525252" }
-    ],
-    dimensions: {
-      metric: "W. 238 x H. 80 x D. 113 cm",
-      imperial: "93.7\"w x 31.5\"h x 44.5\"d",
-      list: [
-        "Width: 238 cm (93.7\")",
-        "Height: 80 cm (31.5\")",
-        "Depth: 113 cm (44.5\")"
-      ]
-    },
-    details: "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design."
+
+    // Fallback arrays (used if a color variant doesn't have its own images)
+    gallery: [],
+    showcaseImages: [],
   },
   "encore": {
     id: "encore",

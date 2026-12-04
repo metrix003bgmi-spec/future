@@ -1,16 +1,103 @@
 "use client";
 
-import { useState } from 'react';
-import Link from 'next/link';
-import { 
-  FaCheck, 
-  FaEye, 
-  FaEyeSlash, 
-  FaRulerCombined, 
-  FaMapMarkerAlt, 
-  FaPlus, 
-  FaMinus 
-} from 'react-icons/fa';
+import { useState, useMemo, useEffect } from "react";
+import Link from "next/link";
+import {
+  FaCheck,
+  FaEye,
+  FaEyeSlash,
+  FaRulerCombined,
+  FaMapMarkerAlt,
+  FaPlus,
+  FaMinus,
+  FaExpand,
+  FaTimes,
+  FaChevronLeft,
+  FaChevronRight,
+} from "react-icons/fa";
+
+interface GalleryItem {
+  url: string;
+  label?: string;
+  category?: string;
+}
+
+// Keeps the previous color solid underneath until the new color is fully decoded
+function SmoothLayer({
+  src,
+  alt,
+  className = "",
+}: {
+  src: string;
+  alt: string;
+  className?: string;
+}) {
+  const [baseSrc, setBaseSrc] = useState(src);
+  const [topSrc, setTopSrc] = useState<string | null>(null);
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    if (!src) return;
+    if (src === baseSrc && !topSrc) return;
+
+    let cancelled = false;
+    const img = new window.Image();
+    img.src = src;
+
+    const commit = () => {
+      if (cancelled) return;
+      setTopSrc(src);
+      setShowTop(false);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (!cancelled) setShowTop(true);
+        });
+      });
+    };
+
+    if (img.decode) {
+      img.decode().then(commit).catch(commit);
+    } else {
+      img.onload = commit;
+      img.onerror = commit;
+    }
+
+    return () => {
+      cancelled = true;
+    };
+  }, [src]);
+
+  useEffect(() => {
+    if (!showTop || !topSrc) return;
+    const timer = setTimeout(() => {
+      setBaseSrc(topSrc);
+      setTopSrc(null);
+      setShowTop(false);
+    }, 320);
+    return () => clearTimeout(timer);
+  }, [showTop, topSrc]);
+
+  return (
+    <div
+      className={`absolute inset-0 w-full h-full pointer-events-none ${className}`}
+    >
+      <img
+        src={baseSrc}
+        alt={alt}
+        className="absolute inset-0 w-full h-full object-cover"
+      />
+      {topSrc && (
+        <img
+          src={topSrc}
+          alt={alt}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${
+            showTop ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      )}
+    </div>
+  );
+}
 
 export default function ProductDetailClient({ product }: { product: any }) {
   // Support both 'upholstery' and 'seats' keys from lib/data.ts
@@ -18,36 +105,156 @@ export default function ProductDetailClient({ product }: { product: any }) {
 
   // Detect whether this product uses the layered customizer or standard gallery
   const isCustomizable = Boolean(
-    upholsteryOptions || 
-    product.base || 
-    product.legs || 
-    product.rims || 
-    product.pillows || 
-    product.pillowBelts
+    upholsteryOptions ||
+    product.base ||
+    product.legs ||
+    product.rims ||
+    product.pillows ||
+    product.pillowBelts,
   );
 
   // --- Layer Selection States ---
   const [activeLegs, setActiveLegs] = useState(product.legs?.[0] || null);
   const [activeBase, setActiveBase] = useState(product.base?.[0] || null);
-  const [activeUpholstery, setActiveUpholstery] = useState(upholsteryOptions?.[0] || null);
+  const [activeUpholstery, setActiveUpholstery] = useState(
+    upholsteryOptions?.[0] || null,
+  );
   const [activeRims, setActiveRims] = useState(product.rims?.[0] || null);
-  const [activePillows, setActivePillows] = useState(product.pillows?.[0] || null);
-  const [activePillowBelts, setActivePillowBelts] = useState(product.pillowBelts?.[0] || null);
+  const [activePillows, setActivePillows] = useState(
+    product.pillows?.[0] || null,
+  );
+  const [activePillowBelts, setActivePillowBelts] = useState(
+    product.pillowBelts?.[0] || null,
+  );
 
   // --- Show / Hide States for Removable Accessories ---
   const [showPillows, setShowPillows] = useState(true);
   const [showPillowBelts, setShowPillowBelts] = useState(true);
 
-  // --- Fallback State for Standard Non-Modular Products ---
-  const [activeStandardImg, setActiveStandardImg] = useState(
-    product.images?.[0] || product.baseImage || ""
+  // --- Gallery & Lightbox States ---
+  // 'customizer' = live layered sofa, number = index in galleryItems
+  const [activeView, setActiveView] = useState<"customizer" | number>(
+    isCustomizable ? "customizer" : 0,
   );
+  const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [lightboxUrl, setLightboxUrl] = useState<string | null>(null);
 
   // --- Accordion State ---
   const [openAccordion, setOpenAccordion] = useState<string | null>(null);
   const toggleAccordion = (section: string) => {
     setOpenAccordion(openAccordion === section ? null : section);
   };
+
+  useEffect(() => {
+    const groups = [
+      product.upholstery,
+      product.seats,
+      product.base,
+      product.legs,
+      product.rims,
+      product.pillows,
+      product.pillowBelts,
+    ];
+
+    groups.forEach((group) => {
+      if (!Array.isArray(group)) return;
+      group.forEach((item: any) => {
+        if (item?.image) {
+          const img = new window.Image();
+          img.src = item.image;
+        }
+      });
+    });
+  }, [product]);
+
+
+  // --- Dynamically pull gallery images from the selected color variant (with fallback) ---
+  const galleryItems: GalleryItem[] = useMemo(() => {
+    const source =
+      activeUpholstery?.gallery ||
+      activeUpholstery?.images ||
+      product.gallery ||
+      product.images ||
+      [];
+
+    return source.map((item: string | GalleryItem, idx: number) =>
+      typeof item === "string" ? { url: item, label: `View ${idx + 1}` } : item,
+    );
+  }, [activeUpholstery, product.gallery, product.images]);
+
+    useEffect(() => {
+    galleryItems.forEach((item) => {
+      if (item.url) {
+        const img = new window.Image();
+        img.src = item.url;
+      }
+    });
+  }, [galleryItems]);
+
+  // Extract unique categories if gallery objects include a `category` field
+  const galleryCategories = useMemo(() => {
+    const cats = new Set<string>();
+    galleryItems.forEach((item) => {
+      if (item.category) cats.add(item.category);
+    });
+    return Array.from(cats);
+  }, [galleryItems]);
+
+  const visibleThumbnails = useMemo(() => {
+    return galleryItems
+      .map((item, originalIndex) => ({ ...item, originalIndex }))
+      .filter(
+        (item) =>
+          selectedCategory === "all" || item.category === selectedCategory,
+      );
+  }, [galleryItems, selectedCategory]);
+
+  // --- Handlers ---
+  const handleSelectUpholstery = (item: any) => {
+    setActiveUpholstery(item);
+    setSelectedCategory("all");
+
+    const variantGallery = item?.gallery || item?.images;
+
+    if (typeof activeView === "number") {
+      if (Array.isArray(variantGallery) && variantGallery.length > 0) {
+        if (activeView >= variantGallery.length) {
+          setActiveView(0);
+        }
+      } else if (isCustomizable) {
+        setActiveView("customizer");
+      }
+    }
+  };
+
+  const selectLayerAndFocus =
+    <T,>(setter: (val: T) => void) =>
+    (item: T) => {
+      setter(item);
+      if (isCustomizable && activeView !== "customizer") {
+        setActiveView("customizer");
+      }
+    };
+
+  const handleStepView = (direction: -1 | 1) => {
+    const views: ("customizer" | number)[] = [
+      ...(isCustomizable ? (["customizer"] as const) : []),
+      ...galleryItems.map((_, idx) => idx),
+    ];
+    if (views.length <= 1) return;
+
+    const currentIdx = views.indexOf(activeView);
+    const nextIdx = (currentIdx + direction + views.length) % views.length;
+    setActiveView(views[nextIdx]);
+  };
+
+  const currentGalleryItem =
+    typeof activeView === "number"
+      ? galleryItems[activeView] || galleryItems[0] || null
+      : null;
+
+  const hasMultipleViews =
+    (isCustomizable && galleryItems.length > 0) || galleryItems.length > 1;
 
   // Reusable Swatch Group Renderer
   const renderSwatchSection = ({
@@ -60,7 +267,7 @@ export default function ProductDetailClient({ product }: { product: any }) {
     isVisible = true,
     onToggleVisibility,
     disabled = false,
-    disabledMessage = ""
+    disabledMessage = "",
   }: {
     title: string;
     options: any[];
@@ -81,11 +288,14 @@ export default function ProductDetailClient({ product }: { product: any }) {
           <span className="text-xs uppercase tracking-widest font-semibold">
             {title}:{" "}
             <span className="text-gray-500 font-normal">
-              {disabled ? disabledMessage : isVisible ? activeItem.name : "Hidden"}
+              {disabled
+                ? disabledMessage
+                : isVisible
+                  ? activeItem.name
+                  : "Hidden"}
             </span>
           </span>
 
-          {/* Show / Hide Button for Removable Accessories */}
           {canToggle && onToggleVisibility && !disabled && (
             <button
               type="button"
@@ -109,14 +319,15 @@ export default function ProductDetailClient({ product }: { product: any }) {
           )}
         </div>
 
-        {/* Swatch Buttons */}
         <div
           className={`flex flex-wrap gap-3 transition-opacity duration-300 ${
-            !isVisible || disabled ? "opacity-30 pointer-events-none" : "opacity-100"
+            !isVisible || disabled
+              ? "opacity-30 pointer-events-none"
+              : "opacity-100"
           }`}
         >
           {options.map((item: any, idx: number) => {
-            const isActive = activeItem.name === item.name;
+            const isActive = activeItem === item;
             return (
               <button
                 key={idx}
@@ -125,7 +336,11 @@ export default function ProductDetailClient({ product }: { product: any }) {
                 title={item.name}
                 className={`relative flex items-center justify-center w-9 h-9 border border-gray-300 ring-offset-2 transition focus:outline-none overflow-hidden ${
                   shape === "circle" ? "rounded-full" : "rounded-md"
-                } ${isActive ? "ring-2 ring-black" : "hover:ring-2 hover:ring-gray-300"}`}
+                } ${
+                  isActive
+                    ? "ring-2 ring-black"
+                    : "hover:ring-2 hover:ring-gray-300"
+                }`}
                 style={{ backgroundColor: item.hex }}
               >
                 {item.texture && (
@@ -148,10 +363,11 @@ export default function ProductDetailClient({ product }: { product: any }) {
 
   return (
     <div className="max-w-[1600px] mx-auto px-6 md:px-12 pb-24">
-      
       {/* Breadcrumbs */}
       <nav className="text-xs uppercase tracking-widest text-gray-400 font-semibold flex gap-2 py-4 mb-4">
-        <Link href="/" className="hover:text-black transition">Home</Link>
+        <Link href="/" className="hover:text-black transition">
+          Home
+        </Link>
         <span>/</span>
         <Link
           href={`/${product.category?.toLowerCase().replace(/\s+/g, "-") || ""}`}
@@ -164,123 +380,274 @@ export default function ProductDetailClient({ product }: { product: any }) {
       </nav>
 
       <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 relative">
-        
         {/* ======================================================= */}
-        {/* LEFT COLUMN: 2D LAYERED VISUALIZER (OR FALLBACK GALLERY) */}
+        {/* LEFT COLUMN: EDGE-TO-EDGE VISUALIZER + VARIANT GALLERY  */}
         {/* ======================================================= */}
         <div className="w-full lg:w-3/5 flex flex-col gap-4">
-          {isCustomizable ? (
-            <div className="relative w-full aspect-[4/3] bg-[#f4f4f4] overflow-hidden flex items-center justify-center">
-              
-              {/* Layer 0: Static Base Sofa or Shadow */}
-              {product.baseImage && (
-                <img
-                  src={product.baseImage}
-                  className="absolute inset-0 w-full h-full object-contain z-0"
-                  alt={product.name}
-                />
-              )}
-
-              {/* Layer 1: Legs */}
-              {activeLegs?.image && (
-                <img
-                  key={activeLegs.image}
-                  src={activeLegs.image}
-                  className="absolute inset-0 w-full h-full object-contain z-10 transition-opacity duration-500 animate-fade-in"
-                  alt={`Legs - ${activeLegs.name}`}
-                />
-              )}
-
-              {/* Layer 2: Structural Base (Woven / Wood Frame) */}
-              {activeBase?.image && (
-                <img
-                  key={activeBase.image}
-                  src={activeBase.image}
-                  className="absolute inset-0 w-full h-full object-contain z-20 transition-opacity duration-500 animate-fade-in"
-                  alt={`Base - ${activeBase.name}`}
-                />
-              )}
-
-              {/* Layer 3: Main Upholstery / Seat */}
-              {activeUpholstery?.image && (
-                <img
-                  key={activeUpholstery.image}
-                  src={activeUpholstery.image}
-                  className="absolute inset-0 w-full h-full object-contain z-30 transition-opacity duration-500 animate-fade-in"
-                  alt={`Upholstery - ${activeUpholstery.name}`}
-                />
-              )}
-
-              {/* Layer 4: Brass Rims / Metallic Accents */}
-              {activeRims?.image && (
-                <img
-                  key={activeRims.image}
-                  src={activeRims.image}
-                  className="absolute inset-0 w-full h-full object-contain z-40 transition-opacity duration-500 animate-fade-in"
-                  alt={`Rims - ${activeRims.name}`}
-                />
-              )}
-
-              {/* Layer 5: Pillows (Smoothly fades out when hidden) */}
-              {activePillows?.image && (
-                <img
-                  key={activePillows.image}
-                  src={activePillows.image}
-                  className={`absolute inset-0 w-full h-full object-contain z-50 transition-opacity duration-500 ${
-                    showPillows ? "opacity-100" : "opacity-0 pointer-events-none"
-                  }`}
-                  alt={`Pillows - ${activePillows.name}`}
-                />
-              )}
-
-              {/* Layer 6: Pillow Belts (Requires BOTH Pillows and Belts to be visible) */}
-              {activePillowBelts?.image && (
-                <img
-                  key={activePillowBelts.image}
-                  src={activePillowBelts.image}
-                  className={`absolute inset-0 w-full h-full object-contain z-60 transition-opacity duration-500 ${
-                    showPillows && showPillowBelts
-                      ? "opacity-100"
-                      : "opacity-0 pointer-events-none"
-                  }`}
-                  alt={`Pillow Belts - ${activePillowBelts.name}`}
-                />
-              )}
-            </div>
-          ) : (
-            /* Fallback Gallery for standard non-customizable products */
-            <>
-              <div className="w-full bg-[#f4f4f4] aspect-[4/3] relative flex items-center justify-center overflow-hidden">
-                {activeStandardImg && (
+          {/* Main Stage (Change aspect-[4/3] to aspect-[16/10] if wide sofas get cropped) */}
+          <div className="relative w-full aspect-[4/3] bg-[#f4f4f4] overflow-hidden flex items-center justify-center group">
+            {isCustomizable && activeView === "customizer" ? (
+              <>
+                {/* Layer 0: Static Base Sofa */}
+                {product.baseImage && (
                   <img
-                    src={activeStandardImg}
+                    src={product.baseImage}
+                    className="absolute inset-0 w-full h-full object-cover z-0"
                     alt={product.name}
-                    className="w-full h-full object-contain mix-blend-multiply p-4 transition-opacity duration-300"
                   />
                 )}
-              </div>
-              {product.images && product.images.length > 1 && (
-                <div className="flex gap-4 overflow-x-auto no-scrollbar pb-2">
-                  {product.images.map((img: string, idx: number) => (
-                    <button
-                      key={idx}
-                      onClick={() => setActiveStandardImg(img)}
-                      className={`flex-shrink-0 w-24 h-24 border-2 transition overflow-hidden bg-[#f4f4f4] ${
-                        activeStandardImg === img
-                          ? "border-black"
-                          : "border-transparent hover:border-gray-300"
+
+                {/* Layer 1: Legs */}
+                {activeLegs?.image && (
+                  <SmoothLayer
+                    src={activeLegs.image}
+                    alt={`Legs - ${activeLegs.name}`}
+                    className="z-10"
+                  />
+                )}
+
+                {/* Layer 2: Structural Base */}
+                {activeBase?.image && (
+                  <SmoothLayer
+                    src={activeBase.image}
+                    alt={`Base - ${activeBase.name}`}
+                    className="z-20"
+                  />
+                )}
+
+                {/* Layer 3: Main Upholstery / Seat */}
+                {product.seatTexturePath && activeUpholstery ? (
+                  <div className="absolute inset-0 z-30 w-full h-full isolate pointer-events-none">
+                    <img
+                      src={product.seatTexturePath}
+                      className="absolute inset-0 w-full h-full object-cover"
+                      alt="Upholstery Texture"
+                    />
+                    <div
+                      className="absolute inset-0 w-full h-full transition-colors duration-300"
+                      style={{
+                        backgroundColor: activeUpholstery.hex,
+                        maskImage: `url("${product.seatTexturePath}")`,
+                        maskSize: "cover",
+                        maskPosition: "center",
+                        maskRepeat: "no-repeat",
+                        WebkitMaskImage: `url("${product.seatTexturePath}")`,
+                        WebkitMaskSize: "cover",
+                        WebkitMaskPosition: "center",
+                        WebkitMaskRepeat: "no-repeat",
+                        mixBlendMode: "multiply",
+                      }}
+                    />
+                  </div>
+                ) : (
+                  activeUpholstery?.image && (
+                    <SmoothLayer
+                      src={activeUpholstery.image}
+                      alt={`Upholstery - ${activeUpholstery.name}`}
+                      className="z-30"
+                    />
+                  )
+                )}
+
+                {/* Layer 4: Brass Rims / Metallic Accents */}
+                {activeRims?.image && (
+                  <SmoothLayer
+                    src={activeRims.image}
+                    alt={`Rims - ${activeRims.name}`}
+                    className="z-40"
+                  />
+                )}
+
+                {/* Layer 5: Pillows */}
+                {product.pillowTexturePath && activePillows ? (
+                  <div
+                    className={`absolute inset-0 z-50 w-full h-full isolate pointer-events-none transition-opacity duration-500 ${
+                      showPillows ? "opacity-100" : "opacity-0"
+                    }`}
+                  >
+                    <img
+                      src={product.pillowTexturePath}
+                      className="absolute inset-0 w-full h-full object-cover"
+                      alt="Pillow Texture"
+                    />
+                    <div
+                      className="absolute inset-0 w-full h-full transition-colors duration-300"
+                      style={{
+                        backgroundColor: activePillows.hex,
+                        maskImage: `url("${product.pillowTexturePath}")`,
+                        maskSize: "cover",
+                        maskPosition: "center",
+                        maskRepeat: "no-repeat",
+                        WebkitMaskImage: `url("${product.pillowTexturePath}")`,
+                        WebkitMaskSize: "cover",
+                        WebkitMaskPosition: "center",
+                        WebkitMaskRepeat: "no-repeat",
+                        mixBlendMode: "multiply",
+                      }}
+                    />
+                  </div>
+                ) : (
+                  activePillows?.image && (
+                    <SmoothLayer
+                      src={activePillows.image}
+                      alt={`Pillows - ${activePillows.name}`}
+                      className={`z-50 transition-opacity duration-500 ${
+                        showPillows ? "opacity-100" : "opacity-0"
                       }`}
-                    >
-                      <img
-                        src={img}
-                        className="w-full h-full object-contain mix-blend-multiply p-1"
-                        alt={`Thumbnail ${idx + 1}`}
-                      />
-                    </button>
-                  ))}
+                    />
+                  )
+                )}
+
+                {/* Layer 6: Pillow Belts */}
+                {activePillowBelts?.image && (
+                  <SmoothLayer
+                    src={activePillowBelts.image}
+                    alt={`Pillow Belts - ${activePillowBelts.name}`}
+                    className={`z-[60] transition-opacity duration-500 ${
+                      showPillows && showPillowBelts
+                        ? "opacity-100"
+                        : "opacity-0"
+                    }`}
+                  />
+                )}
+
+                {/* {galleryItems.length > 0 && (
+                  <span className="absolute top-4 left-4 z-[70] bg-white/90 backdrop-blur-sm px-3 py-1.5 text-[10px] uppercase tracking-widest font-semibold text-black flex items-center gap-1.5">
+                    <FaSlidersH className="text-[9px]" /> Live Customizer
+                  </span>
+                )} */}
+              </>
+            ) : currentGalleryItem ? (
+              /* Active Gallery Image (Edge-to-Edge with Smooth Crossfade) */
+              <>
+                <div
+                  onClick={() => setLightboxUrl(currentGalleryItem.url)}
+                  className="absolute inset-0 w-full h-full z-10 cursor-zoom-in"
+                >
+                  <SmoothLayer
+                    src={currentGalleryItem.url}
+                    alt={currentGalleryItem.label || product.name}
+                  />
                 </div>
+
+                <div className="absolute bottom-4 left-4 right-4 z-20 flex justify-between items-center pointer-events-none">
+                  {currentGalleryItem.label && (
+                    <span className="bg-white/90 backdrop-blur-sm px-3 py-1.5 text-[10px] uppercase tracking-widest font-semibold text-black">
+                      {currentGalleryItem.label}
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setLightboxUrl(currentGalleryItem.url)}
+                    className="pointer-events-auto ml-auto bg-white/90 hover:bg-black hover:text-white text-black p-2.5 transition"
+                    title="Expand Image"
+                  >
+                    <FaExpand className="text-xs" />
+                  </button>
+                </div>
+              </>
+            ) : (
+              product.baseImage && (
+                <img
+                  src={product.baseImage}
+                  alt={product.name}
+                  className="w-full h-full object-cover"
+                />
+              )
+            )}
+
+            {/* Prev / Next Navigation Arrows */}
+            {hasMultipleViews && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => handleStepView(-1)}
+                  aria-label="Previous view"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 z-[70] w-9 h-9 bg-white/85 hover:bg-black hover:text-white text-black flex items-center justify-center opacity-0 group-hover:opacity-100 transition"
+                >
+                  <FaChevronLeft className="text-xs" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleStepView(1)}
+                  aria-label="Next view"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 z-[70] w-9 h-9 bg-white/85 hover:bg-black hover:text-white text-black flex items-center justify-center opacity-0 group-hover:opacity-100 transition"
+                >
+                  <FaChevronRight className="text-xs" />
+                </button>
+              </>
+            )}
+          </div>
+
+          {/* Optional Category Filter Pills */}
+          {galleryCategories.length > 1 && (
+            <div className="flex flex-wrap gap-2">
+              {["all", ...galleryCategories].map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setSelectedCategory(cat)}
+                  className={`text-[10px] uppercase tracking-widest px-3 py-1.5 border transition ${
+                    selectedCategory === cat
+                      ? "border-black bg-black text-white font-semibold"
+                      : "border-gray-200 text-gray-500 hover:border-black hover:text-black"
+                  }`}
+                >
+                  {cat === "all" ? "All Views" : cat}
+                </button>
+              ))}
+            </div>
+          )}
+
+          {/* Thumbnail Strip (Edge-to-Edge) */}
+          {hasMultipleViews && (
+            <div className="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+              {isCustomizable && (
+                <button
+                  type="button"
+                  onClick={() => setActiveView("customizer")}
+                  className={`relative flex-shrink-0 w-24 h-24 border-2 transition overflow-hidden bg-[#f4f4f4] ${
+                    activeView === "customizer"
+                      ? "border-black"
+                      : "border-transparent hover:border-gray-300"
+                  }`}
+                >
+                  {(activeUpholstery?.image || product.baseImage) && (
+                    <img
+                      src={activeUpholstery?.image || product.baseImage}
+                      alt="Customize View"
+                      className="w-full h-full object-cover"
+                    />
+                  )}
+                  {/* <span className="absolute bottom-0 inset-x-0 bg-black/80 text-white text-[9px] uppercase tracking-wider py-0.5 text-center">
+                    Customize
+                  </span> */}
+                </button>
               )}
-            </>
+
+              {visibleThumbnails.map((item) => {
+                const isSelected = activeView === item.originalIndex;
+                return (
+                  <button
+                    key={`${item.url}-${item.originalIndex}`}
+                    type="button"
+                    onClick={() => setActiveView(item.originalIndex)}
+                    title={item.label}
+                    className={`relative flex-shrink-0 w-24 h-24 border-2 transition overflow-hidden bg-[#f4f4f4] ${
+                      isSelected
+                        ? "border-black"
+                        : "border-transparent hover:border-gray-300"
+                    }`}
+                  >
+                    <img
+                      src={item.url}
+                      alt={item.label || `Thumbnail ${item.originalIndex + 1}`}
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                );
+              })}
+            </div>
           )}
         </div>
 
@@ -289,7 +656,6 @@ export default function ProductDetailClient({ product }: { product: any }) {
         {/* ======================================================= */}
         <div className="w-full lg:w-2/5 relative">
           <div className="lg:sticky lg:top-32 flex flex-col">
-            
             <h2 className="font-lato text-4xl md:text-5xl font-light uppercase tracking-wide mb-2">
               {product.name}
             </h2>
@@ -306,66 +672,66 @@ export default function ProductDetailClient({ product }: { product: any }) {
 
             {/* Dynamic Swatch Controls */}
             <div className="mb-4">
-              {/* 1. Main Upholstery / Seat (Circle) */}
               {renderSwatchSection({
                 title: product.seats ? "Seat Upholstery" : "Upholstery",
                 options: upholsteryOptions,
                 activeItem: activeUpholstery,
-                onSelect: setActiveUpholstery,
-                shape: "circle"
+                onSelect: handleSelectUpholstery,
+                shape: "circle",
               })}
 
-              {/* 2. Structural Base Finish (Square) */}
               {renderSwatchSection({
                 title: "Base Finish",
                 options: product.base,
                 activeItem: activeBase,
-                onSelect: setActiveBase,
-                shape: "square"
+                onSelect: selectLayerAndFocus(setActiveBase),
+                shape: "square",
               })}
 
-              {/* 3. Metallic Rims / Accents (Square) */}
               {renderSwatchSection({
                 title: "Rim & Trim Finish",
                 options: product.rims,
                 activeItem: activeRims,
-                onSelect: setActiveRims,
-                shape: "square"
+                onSelect: selectLayerAndFocus(setActiveRims),
+                shape: "square",
               })}
 
-              {/* 4. Legs (Square) */}
               {renderSwatchSection({
                 title: "Legs",
                 options: product.legs,
                 activeItem: activeLegs,
-                onSelect: setActiveLegs,
-                shape: "square"
+                onSelect: selectLayerAndFocus(setActiveLegs),
+                shape: "square",
               })}
 
-              {/* 5. Pillows with Show/Hide Toggle (Circle) */}
               {renderSwatchSection({
                 title: "Pillows",
                 options: product.pillows,
                 activeItem: activePillows,
-                onSelect: setActivePillows,
+                onSelect: selectLayerAndFocus(setActivePillows),
                 shape: "circle",
                 canToggle: true,
                 isVisible: showPillows,
-                onToggleVisibility: () => setShowPillows(!showPillows)
+                onToggleVisibility: () => {
+                  setShowPillows(!showPillows);
+                  if (activeView !== "customizer") setActiveView("customizer");
+                },
               })}
 
-              {/* 6. Pillow Belts with Show/Hide & Dependency on Pillows (Square) */}
               {renderSwatchSection({
                 title: "Pillow Belts",
                 options: product.pillowBelts,
                 activeItem: activePillowBelts,
-                onSelect: setActivePillowBelts,
+                onSelect: selectLayerAndFocus(setActivePillowBelts),
                 shape: "square",
                 canToggle: true,
                 isVisible: showPillowBelts,
-                onToggleVisibility: () => setShowPillowBelts(!showPillowBelts),
+                onToggleVisibility: () => {
+                  setShowPillowBelts(!showPillowBelts);
+                  if (activeView !== "customizer") setActiveView("customizer");
+                },
                 disabled: !showPillows,
-                disabledMessage: "Enable pillows to customize"
+                disabledMessage: "Enable pillows to customize",
               })}
             </div>
 
@@ -412,7 +778,9 @@ export default function ProductDetailClient({ product }: { product: any }) {
                   </button>
                   <div
                     className={`overflow-hidden transition-all duration-400 ease-in-out ${
-                      openAccordion === "details" ? "max-h-[500px] pb-6" : "max-h-0"
+                      openAccordion === "details"
+                        ? "max-h-[500px] pb-6"
+                        : "max-h-0"
                     }`}
                   >
                     <p className="text-sm text-[#656565] font-light leading-relaxed">
@@ -422,40 +790,65 @@ export default function ProductDetailClient({ product }: { product: any }) {
                 </div>
               )}
 
-              {product.dimensions?.list && product.dimensions.list.length > 0 && (
-                <div className="border-b border-[#e5e5e5]">
-                  <button
-                    onClick={() => toggleAccordion("dimensions")}
-                    className="w-full py-5 flex justify-between items-center text-left focus:outline-none group"
-                  >
-                    <span className="text-sm font-semibold uppercase tracking-widest group-hover:text-gray-500 transition">
-                      Dimensions
-                    </span>
-                    {openAccordion === "dimensions" ? (
-                      <FaMinus className="text-xs text-gray-400" />
-                    ) : (
-                      <FaPlus className="text-xs text-gray-400" />
-                    )}
-                  </button>
-                  <div
-                    className={`overflow-hidden transition-all duration-400 ease-in-out ${
-                      openAccordion === "dimensions" ? "max-h-[500px] pb-6" : "max-h-0"
-                    }`}
-                  >
-                    <ul className="list-disc pl-5 mb-4 space-y-1 text-sm text-[#656565] font-light leading-relaxed">
-                      {product.dimensions.list.map((dim: string, idx: number) => (
-                        <li key={idx}>{dim}</li>
-                      ))}
-                    </ul>
+              {product.dimensions?.list &&
+                product.dimensions.list.length > 0 && (
+                  <div className="border-b border-[#e5e5e5]">
+                    <button
+                      onClick={() => toggleAccordion("dimensions")}
+                      className="w-full py-5 flex justify-between items-center text-left focus:outline-none group"
+                    >
+                      <span className="text-sm font-semibold uppercase tracking-widest group-hover:text-gray-500 transition">
+                        Dimensions
+                      </span>
+                      {openAccordion === "dimensions" ? (
+                        <FaMinus className="text-xs text-gray-400" />
+                      ) : (
+                        <FaPlus className="text-xs text-gray-400" />
+                      )}
+                    </button>
+                    <div
+                      className={`overflow-hidden transition-all duration-400 ease-in-out ${
+                        openAccordion === "dimensions"
+                          ? "max-h-[500px] pb-6"
+                          : "max-h-0"
+                      }`}
+                    >
+                      <ul className="list-disc pl-5 mb-4 space-y-1 text-sm text-[#656565] font-light leading-relaxed">
+                        {product.dimensions.list.map(
+                          (dim: string, idx: number) => (
+                            <li key={idx}>{dim}</li>
+                          ),
+                        )}
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              )}
+                )}
             </div>
-
           </div>
         </div>
-
       </div>
+
+      {/* Fullscreen Lightbox */}
+      {lightboxUrl && (
+        <div
+          onClick={() => setLightboxUrl(null)}
+          className="fixed inset-0 z-[100] bg-black/90 flex items-center justify-center p-4 md:p-12 cursor-zoom-out"
+        >
+          <button
+            type="button"
+            onClick={() => setLightboxUrl(null)}
+            aria-label="Close fullscreen view"
+            className="absolute top-6 right-6 text-white/80 hover:text-white p-2"
+          >
+            <FaTimes className="text-2xl" />
+          </button>
+          <img
+            src={lightboxUrl}
+            alt={product.name}
+            className="max-w-full max-h-full object-contain"
+          />
+        </div>
+      )}
     </div>
   );
 }
