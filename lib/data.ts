@@ -1326,22 +1326,121 @@ export const productsDB: Record<string, any> = {
     designer: "Sacha Lakic",
     baseImage: "colors/2yellow.png",
     upholstery: [
-      { name: "Early Frost", hex: "#DBD8D1", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795701703/2.png" },
-      { name: "Rosy Brown", hex: "#AE8882", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795701703/1.png" },
-      { name: "Sage Green", hex: " #85917E", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795701709/4.png" },
-      { name: "Taupe", hex: "#78675B", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795701709/3.png" },
-      { name: "Deep Sage", hex: "#46584C", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772493/6.png" },
-      { name: "Dusty Plum", hex: "#684C57", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772490/11.png" },
-      { name: "Reddish Plum", hex: " #643C45", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772490/10.png" },
-      { name: "Blue Gray", hex: "#4E6972", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772489/7.png" },
-      { name: "Cool Gray Blue", hex: "#52687A", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772493/8.png" },
-      { name: "Dusty Beige", hex: "#B4A28F", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772489/9.png" },
-      { name: "Nutmeg", hex: "#876C5C", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1795772493/5.png" }
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#4c5d63",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-blue_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-blue_3.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-blue_2.avif", label: "Back View", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796307986/mah-4.avif", label: "Living Room", category: "Interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Sage Green",
+        hex: "#85897a",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653038/meridian-lgreen_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-lgreen_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-lgreen_2.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Light Green",
+        hex: "#4c544c",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653037/meridian-dgreen_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653038/meridian-dgreen_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653038/meridian-dgreen_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Blue",
+        hex: "#305145",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653067/meridian-rgreen_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653067/meridian-rgreen_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653067/meridian-rgreen_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Plum",
+        hex: "#a5837c",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653055/meridian-rose_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653056/meridian-rose_3.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653056/meridian-rose_2.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Rose",
+        hex: "#90635b",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653054/meridian-pink_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653055/meridian-pink_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653055/meridian-pink_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Cocoa",
+        hex: "#804736",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653054/meridian-ora_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653054/meridian-ora_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653054/meridian-ora_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Orange",
+        hex: "#d6ab66",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653068/meridian-yellow_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653068/meridian-yellow_2.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653069/meridian-yellow_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/emerald-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
     ],
-    pillows: [
-      { name: "Velvet - Rust", hex: "#3c850c", image: "/images/sofa/pillow-rust.png" },
-      { name: "Velvet - Sage", hex: "#643C45", image: "/images/sofa/pillow-sage.png" }
-    ],
+    // pillows: [
+    //   { name: "Velvet - Rust", hex: "#3c850c", image: "/images/sofa/pillow-rust.png" },
+    //   { name: "Velvet - Sage", hex: "#643C45", image: "/images/sofa/pillow-sage.png" }
+    // ],
     dimensions: {
       metric: "W. 240 x H. 80 x D. 110 cm",
       imperial: "94.5\"w x 31.5\"h x 43.3\"d",
