@@ -210,7 +210,7 @@ export const catalogData = {
       id: "matte",
       name: "Matte",
       designer: "Hans Hopfer",
-      imgPrimary: "/Catalogue Images/Sofa Sets/89.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663167/matte-og_1.avif",
       imgSecondary: "/Secondary/026.jpg",
       link: "/product/matte"
     },
@@ -218,7 +218,7 @@ export const catalogData = {
       id: "nature",
       name: "Nature",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/029.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663185/nature-og_1.avif",
       imgSecondary: "/Secondary/031.jpg",
       link: "/product/nature"
     },
@@ -226,7 +226,7 @@ export const catalogData = {
       id: "avant",
       name: "Avant",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/032.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663201/avant-og_1.avif",
       imgSecondary: "/Secondary/034.jpg",
       link: "/product/avant"
     },
@@ -234,7 +234,7 @@ export const catalogData = {
       id: "sky",
       name: "Sky",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/035.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663255/sky-og_1.avif",
       imgSecondary: "/Secondary/036.jpg",
       link: "/product/sky"
     },
@@ -242,7 +242,7 @@ export const catalogData = {
       id: "retro",
       name: "Retro",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/037.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663278/retro-og_1.avif",
       imgSecondary: "/Secondary/038.jpg",
       link: "/product/retro"
     },
@@ -250,7 +250,7 @@ export const catalogData = {
       id: "vip",
       name: "Vip",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/039.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663323/vip-og_1.avif",
       imgSecondary: "/Secondary/041.jpg",
       link: "/product/vip"
     },
@@ -282,7 +282,7 @@ export const catalogData = {
       id: "casu",
       name: "Casu",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/054.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663366/casu-lg_1.avif",
       imgSecondary: "/Secondary/056.jpg",
       link: "/product/casu"
     },
@@ -298,7 +298,7 @@ export const catalogData = {
       id: "peace",
       name: "Peace",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/062.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663390/peace-og_1.avif",
       imgSecondary: "/Secondary/064.jpg",
       link: "/product/peace"
     },
@@ -306,7 +306,7 @@ export const catalogData = {
       id: "comba",
       name: "Comba",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/066.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663410/comba-og_1.avif",
       imgSecondary: "/Secondary/068.jpg",
       link: "/product/comba"
     },
@@ -314,7 +314,7 @@ export const catalogData = {
       id: "musta",
       name: "Musta",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/070.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663429/musta-og_1.avif",
       imgSecondary: "/Secondary/072.jpg",
       link: "/product/musta"
     },
@@ -322,7 +322,7 @@ export const catalogData = {
       id: "baw",
       name: "Baw",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/075.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663447/baw-og_1.avif",
       imgSecondary: "/Secondary/077.jpg",
       link: "/product/baw"
     },
@@ -330,7 +330,7 @@ export const catalogData = {
       id: "tide",
       name: "Tide",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/079.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663464/tide-og_1.avif",
       imgSecondary: "/Secondary/082.jpg",
       link: "/product/tide"
     },
@@ -338,7 +338,7 @@ export const catalogData = {
       id: "ancie",
       name: "Ancie",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/084.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663554/ancie-og_1.avif",
       imgSecondary: "/Secondary/086.jpg",
       link: "/product/ancie"
     },
@@ -346,7 +346,7 @@ export const catalogData = {
       id: "neat",
       name: "Neat",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/088.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663599/neat-og_1.avif",
       imgSecondary: "/Secondary/090.jpg",
       link: "/product/neat"
     },
@@ -354,7 +354,7 @@ export const catalogData = {
       id: "grace",
       name: "Grace",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/092.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663619/grace-og_1.avif",
       imgSecondary: "/Secondary/094.jpg",
       link: "/product/grace"
     },
@@ -362,7 +362,7 @@ export const catalogData = {
       id: "smoth",   
       name: "Smoth",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/096.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663642/smoth-og_1.avif",
       imgSecondary: "/Secondary/098.jpg",
       link: "/product/smoth"
     },
@@ -378,7 +378,7 @@ export const catalogData = {
       id: "matre",
       name: "Matre",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/104.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663664/matre-og_1.avif",
       imgSecondary: "/Secondary/106.jpg",
       link: "/product/matre"
     },
@@ -386,7 +386,7 @@ export const catalogData = {
       id: "finn",
       name: "Finn",
       designer: "Hans Hopfer",
-      imgPrimary: "/Secondary/108.jpg",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663879/finn-og_1.avif",
       imgSecondary: "/Secondary/110.jpg",
       link: "/product/finn"
     }
@@ -395,22 +395,22 @@ export const catalogData = {
   ],
   beds: [
     {
-      id: "bed-alpha",
-      name: "Alpha Bed",
+      id: "alpha",
+      name: "Alpha",
       designer: "FurnWalk Studio",
-      imgPrimary: "/Catalogue Images/Bed Sets/178.jpg", 
-      imgSecondary: "/Secondary/008.jpg",
-      link: "/product/bed-alpha",
+      imgPrimary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-og_1.avif", 
+      imgSecondary: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif",
+      link: "/product/alpha",
       style: "Modern",
       subStyle: "Premium"
     },
     {
       id: "luxe",
-      name: "Luxe Bed",
+      name: "Luxe",
       designer: "FurnWalk Studio",
       imgPrimary: "/Secondary/b1.jpg", 
       imgSecondary: "/Secondary/b3.jpg",
-      link: "/product/bed-luxe",
+      link: "/product/luxe",
       style: "Modern",
       subStyle: "Premium"
     },
@@ -982,12 +982,12 @@ export const catalogData = {
   ],
   "dining-table-sets": [
     {
-      id: "alpha",
-      name: "Alpha",
+      id: "alp",
+      name: "Alp",
       designer: "FurnWalk Studio",
       imgPrimary: "/Secondary/dt1.jpg",
       imgSecondary: "/Secondary/dt5.jpg",
-      link: "/product/alpha"
+      link: "/product/alp"
     },
     {
       id: "buu",
@@ -1910,7 +1910,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#80826d",
+        hex: "#c8c3be",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999414/mesh-raw_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -1926,7 +1926,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#60bdda",
+        hex: "#79898d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432823/mesh-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -1942,7 +1942,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#8d8b7b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432830/mesh-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -1958,7 +1958,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#17503a",
+        hex: "#3e3f33",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432826/mesh-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432829/mesh-dg_3.avif", label: "Side Profile", category: "angle" },
@@ -1971,7 +1971,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#815740",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432834/mesh-or_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -1987,7 +1987,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#e2b5d2",
+        hex: "#af9287",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432838/mesh-pink_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2003,7 +2003,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#50163a",
+        hex: "#563635",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432842/mesh-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432845/mesh-plum_3.avif", label: "Side Profile", category: "angle" },
@@ -2076,7 +2076,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#80826d",
+        hex: "#d2d2ce",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797000083/shyn-raw_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2092,7 +2092,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#44879b",
+        hex: "#6d8186",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432995/shyn-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2108,7 +2108,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#85e9cb",
+        hex: "#959688",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432999/shyn-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2124,7 +2124,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#56594d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432997/shyn-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432998/shyn-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -2137,7 +2137,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#b89b90",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433005/shyn-pink_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2153,7 +2153,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#6a4a49",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433008/shyn-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2169,7 +2169,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#a16d42",
+        hex: "#976a50",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433002/shyn-or_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433003/shyn-or_2.avif", label: "Side Profile", category: "angle" },
@@ -2242,7 +2242,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#52646a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797000170/blew-raw_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2258,7 +2258,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#5e6156",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433207/blew-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2274,7 +2274,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#3d3e32",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433201/blew-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433203/blew-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -2287,7 +2287,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#9f8277",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433216/blew-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2303,7 +2303,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#664140",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433213/blew-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2319,7 +2319,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#d2c9b7",
+        hex: "#7c503a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433210/blew-or_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433212/blew-or_2.avif", label: "Side Profile", category: "angle" },
@@ -2332,7 +2332,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#80826d",
+        hex: "#c0b7ac",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797433204/blew-ivory_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2392,7 +2392,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#dcd2d0",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797000323/quet-raw_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2409,7 +2409,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#8d8c80",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485648/quet-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2425,7 +2425,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#3f4234",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485645/quet-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485647/quet-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -2438,7 +2438,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#c0a19a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485652/quet-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2454,7 +2454,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#724849",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485650/quet-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2470,7 +2470,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#d2c9b7",
+        hex: "#829399",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485644/quet-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485644/quet-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -2483,7 +2483,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#80826d",
+        hex: "#887668",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797485645/quet-cocoa_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2543,7 +2543,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c5b5a3",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797490408/encore-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2560,7 +2560,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#796659",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432059/encore-coco_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2576,7 +2576,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#989c87",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432060/encore-lg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432060/encore-lg_2.avif", label: "Side Profile", category: "angle" },
@@ -2589,7 +2589,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#464b3e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432059/encore-dg_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2605,7 +2605,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#aa8279",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432061/encore-pink_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2621,7 +2621,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#d2c9b7",
+        hex: "#5d393c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432062/encore-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432064/encore-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -2634,7 +2634,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#80826d",
+        hex: "#74878f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432059/encore-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2694,7 +2694,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#2b3134",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797493794/muave-og.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2711,7 +2711,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#757668",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432219/muave-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2727,7 +2727,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#49565f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432219/muave-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432219/muave-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -2740,7 +2740,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#8b6d6a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432220/muave-pink_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2756,7 +2756,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#5c3e43",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432221/muave-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2845,7 +2845,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#5a5046",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797498700/deluxe-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2862,7 +2862,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#71534ep",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432359/deluxe-pink_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2878,7 +2878,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#5a3a39",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432362/deluxe-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432363/deluxe-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -2891,7 +2891,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#515a5c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432353/deluxe-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -2907,7 +2907,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#363b33",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432356/deluxe-dg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -2996,7 +2996,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c5bcb2",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797499192/coze-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3013,7 +3013,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#8c665d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432473/coze-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3029,7 +3029,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#573738",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432471/coze-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432472/coze-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -3042,7 +3042,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#48493b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432469/coze-green_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3058,7 +3058,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#4d5a63",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432468/coze-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3147,7 +3147,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#75664b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797501336/trops-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3164,7 +3164,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#494a3c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432629/trops-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3180,7 +3180,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#374145",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432625/trops-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432626/trops-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -3193,7 +3193,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#765550",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-pink_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3209,7 +3209,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#452825",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432635/trops-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3298,7 +3298,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#7b573e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507193/sun-coco_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3315,7 +3315,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#a47667",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507207/sun-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3331,7 +3331,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#492825",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507202/sun-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507205/sun-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -3344,7 +3344,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#576368",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507189/sun-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3360,7 +3360,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#3e3c2a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797507198/sun-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3449,7 +3449,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c8c5c8",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663123/plain-white_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3466,7 +3466,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#ab8d8a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663122/plain-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3482,7 +3482,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#4b2d30",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663122/plain-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663122/plain-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -3495,7 +3495,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#4e4f41",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663120/plain-gr_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3511,7 +3511,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#4e5b62",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663121/plain-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3555,7 +3555,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#2d2d2d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663144/cobalt-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3572,7 +3572,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#363729",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663143/cobalt-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3588,7 +3588,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#785950",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663150/cobalt-rose_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663151/cobalt-rose_2.avif", label: "Side Profile", category: "angle" },
@@ -3601,7 +3601,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#352323",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663149/cobalt-plum_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3617,7 +3617,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#3e4d54",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663142/cobalt-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3661,7 +3661,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#2c2c2c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663167/matte-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3678,7 +3678,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#3e4e54",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663165/matte-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3694,7 +3694,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#37382c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663167/matte-green_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663166/matte-green_2.avif", label: "Side Profile", category: "angle" },
@@ -3707,7 +3707,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#876059",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663172/matte-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3723,7 +3723,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#42272b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663171/matte-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3767,7 +3767,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#20352a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663185/nature-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3784,7 +3784,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#35362c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663183/nature-dgreen_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3800,7 +3800,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#2e414b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663183/nature-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663182/nature-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -3813,7 +3813,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#7e635d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663188/nature-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3829,7 +3829,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#483233",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663187/nature-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3873,7 +3873,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#055764",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663201/avant-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3890,7 +3890,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#34525f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3906,7 +3906,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#323c34",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663197/avant-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663196/avant-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -3919,7 +3919,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#865856",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663204/avant-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3935,7 +3935,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#46151e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663203/avant-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -3979,7 +3979,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#7085a2",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663255/sky-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -3996,7 +3996,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#3b4651",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663251/sky-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4012,7 +4012,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#434944",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663251/sky-green_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663252/sky-green_2.avif", label: "Side Profile", category: "angle" },
@@ -4025,7 +4025,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#7a6465",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663260/sky-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4041,7 +4041,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#4d393d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663257/sky-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4085,7 +4085,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#9b5d34",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663278/retro-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4102,7 +4102,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#92665a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663283/retro-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4118,7 +4118,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#673832",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663279/retro-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663281/retro-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -4131,7 +4131,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#474e51",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663271/retro-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4147,7 +4147,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#454130",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663270/retro-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4191,7 +4191,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#84553f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663323/vip-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4208,7 +4208,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#8f6254",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663327/vip-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4224,7 +4224,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#49241e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663326/vip-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663327/vip-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -4237,7 +4237,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#3d4045",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663317/vip-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4253,7 +4253,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#403a27",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663321/vip-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4297,7 +4297,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#0c0c0c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663347/foam-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4314,7 +4314,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#2d1f20",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663350/foam-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4330,7 +4330,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#795855",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663352/foam-rose_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663353/foam-rose_2.avif", label: "Side Profile", category: "angle" },
@@ -4343,7 +4343,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#3e474f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663338/foam-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4359,7 +4359,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#302f22",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663341/foam-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4459,7 +4459,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#4d5948",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663366/casu-lg_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4476,7 +4476,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#2b3325",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663362/casu-dg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4492,7 +4492,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#38484e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663360/casu-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663361/casu-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -4505,7 +4505,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#7e594f",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663371/casu-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4521,7 +4521,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#392523",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663369/casu-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4593,7 +4593,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c1aea0",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663390/peace-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4610,7 +4610,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#475155",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663381/peace-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4626,7 +4626,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#494939",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663383/peace-green_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663385/peace-green_2.avif", label: "Side Profile", category: "angle" },
@@ -4639,7 +4639,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#895e50",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663397/peace-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4655,7 +4655,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#5c3a38",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663394/peace-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4699,7 +4699,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#8a7769",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663410/comba-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4716,7 +4716,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#a3847d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663415/comba-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4732,7 +4732,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#422e2e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663413/comba-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663414/comba-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -4745,7 +4745,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#435057",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663403/comba-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4761,7 +4761,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#35362a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663406/comba-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4805,7 +4805,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#644b2b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663429/musta-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4822,7 +4822,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#7b5649",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663434/musta-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4838,7 +4838,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#543730",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663431/musta-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663433/musta-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -4851,7 +4851,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#414b4d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663422/musta-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4867,7 +4867,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#41402e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663426/musta-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4911,7 +4911,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#64605b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663447/baw-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4928,7 +4928,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#626b71",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663440/baw-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -4944,7 +4944,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#3b3e30",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663441/baw-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663444/baw-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -4957,7 +4957,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#8c6e69",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663451/baw-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -4973,7 +4973,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#5b3a3e",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663449/baw-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5017,7 +5017,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c6c1b6",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663464/tide-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5034,7 +5034,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#a38176",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663468/tide-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5050,7 +5050,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#452d2b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663466/tide-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663468/tide-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -5063,7 +5063,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#4d575b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663456/tide-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5079,7 +5079,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#3c4134",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663459/tide-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5123,7 +5123,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c4b3ab",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663554/ancie-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5140,11 +5140,11 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#bd948b",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663560/ancie-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663560/ancie-rose_1.avif", label: "Side Profile", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663561/ancie-rose_2.avif", label: "Side Profile", category: "angle" },
           // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
           // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
         ],
@@ -5156,7 +5156,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#552f31",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663557/ancie-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663558/ancie-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -5169,7 +5169,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#485157",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663546/ancie-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5185,7 +5185,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#3e4035",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663549/ancie-dg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5229,7 +5229,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#c2c3bf",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663599/neat-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5246,7 +5246,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#b68e87",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663606/neat-rose_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5262,7 +5262,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#4e2c2d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663603/neat-plum_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663605/neat-plum_2.avif", label: "Side Profile", category: "angle" },
@@ -5275,7 +5275,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#4f5a63",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663589/neat-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5291,7 +5291,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#31342a",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663592/neat-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5335,7 +5335,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#202f24",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663619/grace-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5352,7 +5352,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#292c22",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663616/grace-lg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5368,7 +5368,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#2f3f41",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663613/grace-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663615/grace-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -5381,7 +5381,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#65433d",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663625/grace-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5397,7 +5397,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#2d1d1c",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663622/grace-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5441,7 +5441,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#232b29",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663642/smoth-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5458,7 +5458,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#4b4c40",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663636/smoth-dg_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5474,7 +5474,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#586971",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663632/smoth-blue_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663635/smoth-blue_2.avif", label: "Side Profile", category: "angle" },
@@ -5487,7 +5487,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#9d7e79",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663648/smoth-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5503,7 +5503,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#4f3232",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663645/smoth-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5575,7 +5575,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#d4d2ce",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663664/matre-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5592,7 +5592,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#718187",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663655/matre-blue_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5608,7 +5608,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#646557",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663658/matre-dg_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663660/matre-dg_2.avif", label: "Side Profile", category: "angle" },
@@ -5621,7 +5621,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#b68e85",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663670/matre-rose_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5637,7 +5637,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#774f50",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663667/matre-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5681,7 +5681,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a",
+        hex: "#b39393",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663879/finn-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5698,7 +5698,7 @@ export const productsDB: Record<string, any> = {
       }, 
       {
         name: "Boucle - Pearl",
-        hex: "#9d6649",
+        hex: "#442022",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663886/finn-plum_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5714,7 +5714,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Deep Emerald",
-        hex: "#645141",
+        hex: "#844e35",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663884/finn-orange_1.avif",
         gallery: [
           { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663886/finn-orange_2.avif", label: "Side Profile", category: "angle" },
@@ -5727,7 +5727,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
+        hex: "#525c64",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663676/finn-blue_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -5743,7 +5743,7 @@ export const productsDB: Record<string, any> = {
       },
       {
         name: "Boucle - Pearl",
-        hex: "#6b4244",
+        hex: "#3e3c28",
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663722/finn-green_1.avif",
         // Thumbnail strip images for Pearl
         gallery: [
@@ -5779,118 +5779,373 @@ export const productsDB: Record<string, any> = {
 
 
 
-  "bed-alpha": {
-    id: "bed-alpha",
+  "alpha": {
+    id: "alpha",
     category: "Beds",
     name: "Alpha",
-    type: "Modular Bed System",
+    type: "Soft Bed",
     designer: "Sacha Lakic",
-    images: [
-      "/Catalogue Images/Bed Sets/178.jpg",
-      "/gallery/179.jpg",
-      "/Secondary/008.jpg"
+
+    upholstery: [
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#a5835a", 
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-og_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-og_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      }, 
+      {
+        name: "Boucle - Pearl",
+        hex: "#9d6649",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841327/alpha-rose_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841327/alpha-rose_2.avif ", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Velvet - Deep Emerald",
+        hex: "#645141",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-plum_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-plum_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#af8a7d",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-blue_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-blue_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#6b4244",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-green_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-green_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
     ],
-    swatches: [
-      { name: "Techno 2D - Yellow", hex: "#dcb935" },
-      { name: "Techno 3D - Cobalt", hex: "#2b4a78" },
-      { name: "Techno 4D - Graphite", hex: "#525252" }
-    ],
-    dimensions: {
-      metric: "W. 238 x H. 80 x D. 113 cm",
-      imperial: "93.7\"w x 31.5\"h x 44.5\"d",
-      list: [
-        "Width: 238 cm (93.7\")",
-        "Height: 80 cm (31.5\")",
-        "Depth: 113 cm (44.5\")"
-      ]
-    },
-    details: "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design."
+
+    // Fallback arrays (used if a color variant doesn't have its own images)
+    gallery: [],
+    showcaseImages: [],
   },
-  "bed-luxe": {
-    id: "bed-luxe",
+  "luxe": {
+    id: "luxe",
     category: "Beds",
     name: "Luxe",
-    type: "Modular Bed System",
+    type: "Soft Bed",
     designer: "Sacha Lakic",
-    images: [
-      "/Secondary/b1.jpg",
-      "/Secondary/b2.jpg",
-      "/Secondary/b3.jpg",
-      "/Secondary/b4.jpg"
+
+    upholstery: [
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#a5835a", 
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841365/luxe-og_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841366/luxe-og_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      }, 
+      {
+        name: "Boucle - Pearl",
+        hex: "#9d6649",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841364/luxe-green_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841364/luxe-green_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Velvet - Deep Emerald",
+        hex: "#645141",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841363/luxe_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841364/luxe_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#af8a7d",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841369/luxe-rose_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841370/luxe-rose_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#6b4244",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841367/luxe-plum_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841367/luxe-plum_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
     ],
-    swatches: [
-      { name: "Techno 2D - Yellow", hex: "#dcb935" },
-      { name: "Techno 3D - Cobalt", hex: "#2b4a78" },
-      { name: "Techno 4D - Graphite", hex: "#525252" }
-    ],
-    dimensions: {
-      metric: "W. 238 x H. 80 x D. 113 cm",
-      imperial: "93.7\"w x 31.5\"h x 44.5\"d",
-      list: [
-        "Width: 238 cm (93.7\")",
-        "Height: 80 cm (31.5\")",
-        "Depth: 113 cm (44.5\")"
-      ]
-    },
-    details: "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design."
+
+    // Fallback arrays (used if a color variant doesn't have its own images)
+    gallery: [],
+    showcaseImages: [],
   },
   "nod": {
     id: "nod",
     category: "Beds",
     name: "Nod",
-    type: "Modular Bed System",
+    type: "Soft Bed",
     designer: "Sacha Lakic",
-    images: [
-      "/Secondary/b5.jpg",
-      "/Secondary/b6.jpg",
-      "/Secondary/b7.jpg",
-      "/Secondary/b8.jpg"
+
+    upholstery: [
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#a5835a", 
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841401/nod-og_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841401/nod-og_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      }, 
+      {
+        name: "Boucle - Pearl",
+        hex: "#9d6649",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841399/nod-green_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841399/nod-green_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Velvet - Deep Emerald",
+        hex: "#645141",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841398/nod-blue_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841398/nod-blue_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#af8a7d",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841405/nod-rose_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841407/nod-rose_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#6b4244",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841402/nod-plum_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841403/nod-plum_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
     ],
-    swatches: [
-      { name: "Techno 2D - Yellow", hex: "#dcb935" },
-      { name: "Techno 3D - Cobalt", hex: "#2b4a78" },
-      { name: "Techno 4D - Graphite", hex: "#525252" }
-    ],
-    dimensions: {
-      metric: "W. 238 x H. 80 x D. 113 cm",
-      imperial: "93.7\"w x 31.5\"h x 44.5\"d",
-      list: [
-        "Width: 238 cm (93.7\")",
-        "Height: 80 cm (31.5\")",
-        "Depth: 113 cm (44.5\")"
-      ]
-    },
-    details: "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design."
+
+    // Fallback arrays (used if a color variant doesn't have its own images)
+    gallery: [],
+    showcaseImages: [],
   },
   "grizz": {
     id: "grizz",
     category: "Beds",
     name: "Grizz",
-    type: "Modular Bed System",
+    type: "Soft Bed",
     designer: "Sacha Lakic",
-    images: [
-      "/Secondary/b9.jpg",
-      "/Secondary/b10.jpg",
-      "/Secondary/b11.jpg",
-      "/Secondary/b12.jpg",
-      "/Secondary/b13.jpg",
-      "/Secondary/b14.jpg"
+
+    upholstery: [
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#a5835a", 
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841459/grizz-og_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841465/grizz-og_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      }, 
+      {
+        name: "Boucle - Pearl",
+        hex: "#9d6649",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841469/grizz-rose_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841470/grizz-rose_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
+      {
+        name: "Velvet - Deep Emerald",
+        hex: "#645141",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841466/grizz-plum_1.avif",
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841468/grizz-plum_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
+        ],
+        showcaseImages: [
+          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
+        ],
+      },
+      {
+        name: "Velvet - Glacier Blue",
+        hex: "#af8a7d",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841457/grizz-green_1.avif",
+        // Thumbnail strip images for Glacier Blue
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841459/grizz-green_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Glacier Blue
+        showcaseImages: [
+          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
+          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
+        ],
+      },
+      {
+        name: "Boucle - Pearl",
+        hex: "#6b4244",
+        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841453/grizz-blue_1.avif",
+        // Thumbnail strip images for Pearl
+        gallery: [
+          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841454/grizz-blue_2.avif", label: "Side Profile", category: "angle" },
+          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
+          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
+        ],
+        // Editorial grid images below for Pearl
+        showcaseImages: [
+          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
+          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
+        ],
+      },
     ],
-    swatches: [
-      { name: "Techno 2D - Yellow", hex: "#dcb935" },
-      { name: "Techno 3D - Cobalt", hex: "#2b4a78" },
-      { name: "Techno 4D - Graphite", hex: "#525252" }
-    ],
-    dimensions: {
-      metric: "W. 238 x H. 80 x D. 113 cm",
-      imperial: "93.7\"w x 31.5\"h x 44.5\"d",
-      list: [
-        "Width: 238 cm (93.7\")",
-        "Height: 80 cm (31.5\")",
-        "Depth: 113 cm (44.5\")"
-      ]
-    },
-    details: "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design."
+
+    // Fallback arrays (used if a color variant doesn't have its own images)
+    gallery: [],
+    showcaseImages: [],
   },
   "mod": {
     id: "mod",
@@ -6796,10 +7051,10 @@ export const productsDB: Record<string, any> = {
   },
 
 
-  "alpha": {
-    id: "alpha",
+  "alp": {
+    id: "alp",
     category: "Dining Tables",
-    name: "Alpha",
+    name: "Alp",
     type: "Dining Table",
     designer: "Sacha Lakic",
     images: [
