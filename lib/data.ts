@@ -1365,19 +1365,20 @@ export const productsDB: Record<string, any> = {
       id: "velvet",
       label: "Velvet",
       finishType: "velvet",
-      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798299357/rt.png",
-      tintOpacity: 0.88,
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798441765/rex.png",
+      tintOpacity: 0.85,
       colors: [
-        { id: "glacier", name: "Glacier Blue", hex: "#76939e" },
-        { id: "emerald", name: "Deep Emerald", hex: "#23423c" },
-        { id: "ochre", name: "Ochre Yellow", hex: "#e4be5f" },
+        { id: "glacier", name: "Glacier Blue", hex: "#e6b065" },
+        { id: "emerald", name: "Deep Emerald", hex: "#a88780" },
+        { id: "ochre", name: "Ochre Yellow", hex: "#8f6058" },
+        { id: "sage", name: "Sage Green", hex: "#75796a" },
       ],
     },
     {
       id: "boucle",
       label: "Bouclé",
       finishType: "boucle",
-      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798299173/err.png",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798440772/pew.png",
       tintOpacity: 0.95,
       colors: [
         { id: "pearl", name: "Pearl", hex: "#e5e3de" },
@@ -1389,7 +1390,7 @@ export const productsDB: Record<string, any> = {
       id: "leather",
       label: "Full-Grain Leather",
       finishType: "leather",
-      textureMask: "/images/vip/studio-seat-leather-gray.png",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798439600/kin.png",
       tintOpacity: 0.82,
       colors: [
         { id: "cognac", name: "Cognac", hex: "#8b4a2b" },
@@ -1405,8 +1406,12 @@ export const productsDB: Record<string, any> = {
       label: "Wood Veneer",
       finishType: "veneer",
       colors: [
-        { id: "walnut", name: "Smoked Walnut", hex: "#4a3728", image: "/images/vip/base-walnut.png" },
-        { id: "oak", name: "Natural Oak", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798206326/crown-front.png" },
+        { id: "default", name: "default", hex: "#4a3728", image: "/images/vip/base-walnut.png" },
+        { id: "walnut", name: "Crown-Cut Walnut", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798206326/crown-front.png" },
+        { id: "rosewood", name: "Santos Rosewood & Palisander", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798445248/ven.png" },
+        { id: "oak", name: "Smoked Vintage Oak", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798447236/ttt.png" },
+        { id: "hardwood", name: "Ultra-Thin Stain-Ready Hardwood", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798448083/woo.png" },
+        
       ],
     },
     {
@@ -1462,47 +1467,94 @@ export const productsDB: Record<string, any> = {
   // Multi-angle views (front cutouts never bleed onto side/interior shots)
   views: [
     {
-      id: "studio",
-      label: "3/4 Studio",
-      category: "studio",
-      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653068/meridian-yellow_1.avif",
-      isDefault: true,
-      hotspots: [
-        { partId: "upholstery", number: 1, label: "Upholstery", x: 52, y: 48 },
-        { partId: "base", number: 2, label: "Veneer Base", x: 46, y: 74 },
-        { partId: "rims", number: 3, label: "Rim", x: 26, y: 69 },
-        { partId: "pillows", number: 4, label: "Pillows", x: 38, y: 38 },
-        { partId: "pillowBelts", number: 5, label: "Belt", x: 64, y: 41 },
-      ],
-    },
-    {
       id: "front",
       label: "Front Elevation",
       category: "elevation",
-      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653068/meridian-yellow_1.avif",
-      partOverrides: {
-        upholstery: { textureMask: "/images/vip/front-seat-gray.png" },
-      },
+      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798442030/rwa.jpg",
+      isDefault: true,
       hotspots: [
         { partId: "upholstery", number: 1, label: "Upholstery", x: 50, y: 50 },
         { partId: "base", number: 2, label: "Veneer Base", x: 50, y: 78 },
       ],
     },
     {
-      id: "side",
-      label: "Side Profile",
-      category: "side",
-      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796653068/meridian-yellow_2.avif",
-      imagesByOption: {
-        glacier: "/images/vip/side-glacier.jpg",
-        emerald: "/images/vip/side-emerald.jpg",
+    id: "side",
+    label: "Side Profile",
+    category: "side",
+    baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798462300/remove_pillows_from_this_sofa_637aec03.png",
+    partOverrides: {
+      upholstery: {
+        masksByMaterial: {
+          velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+          boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798461457/suu.png",
+          leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+        },
+        textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464664/sas.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
       },
     },
+  },
+  {
+    id: "back",
+    label: "Back Profile",
+    category: "back",
+    baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464922/don_t_change_anything_cb442355.png",
+    partOverrides: {
+      upholstery: {
+        masksByMaterial: {
+          velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+          boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798467030/kng.png",
+          leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798466131/dj.png",
+        },
+        // textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798465372/ddd.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
+      },
+    },
+  },
     {
       id: "interior",
       label: "Interior Context",
       category: "interior",
-      baseImage: "/images/vip/interior-room.jpg",
+      baseImage: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base.jpg",
+      partOverrides: {
+        upholstery: {
+          textureMask: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-seat-gray.png",
+        },
+        base: {
+          optionImages: {
+            walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-walnut.png",
+            oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-oak.png",
+          },
+        },
+      },
     },
   ],
 
@@ -5926,98 +5978,249 @@ export const productsDB: Record<string, any> = {
 
 
 
-  "alpha": {
-    id: "alpha",
-    category: "Beds",
-    name: "Alpha",
-    type: "Soft Bed",
-    designer: "Sacha Lakic",
+  alpha: {
+  id: "alpha",
+  category: "Beds",
+  name: "Alpha",
+  type: "Soft Bed",
+  designer: "Sacha Lakic",
+  stageAspect: "aspect-[4/3]", // Match your exported frame aspect ratio so hotspots never drift
 
-    upholstery: [
-      {
-        name: "Velvet - Glacier Blue",
-        hex: "#a5835a", 
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-og_1.avif",
-        // Thumbnail strip images for Glacier Blue
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-og_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
-        ],
-        // Editorial grid images below for Glacier Blue
-        showcaseImages: [
-          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
-          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
-        ],
-      }, 
-      {
-        name: "Boucle - Pearl",
-        hex: "#9d6649",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841327/alpha-rose_1.avif",
-        // Thumbnail strip images for Pearl
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841327/alpha-rose_2.avif ", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Pearl
-        showcaseImages: [
-          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
-          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
-        ],
-      },
-      {
-        name: "Velvet - Deep Emerald",
-        hex: "#645141",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-plum_1.avif",
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841326/alpha-plum_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
-        ],
-        showcaseImages: [
-          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
-        ],
-      },
-      {
-        name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-blue_1.avif",
-        // Thumbnail strip images for Glacier Blue
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-blue_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Glacier Blue
-        showcaseImages: [
-          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
-          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
-        ],
-      },
-      {
-        name: "Boucle - Pearl",
-        hex: "#6b4244",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-green_1.avif",
-        // Thumbnail strip images for Pearl
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841325/alpha-green_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Pearl
-        showcaseImages: [
-          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
-          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
-        ],
-      },
-    ],
+  // 1. Upholstery (1 grayscale mask per fabric type -> unlimited colors)
+  upholsteryMaterials: [
+    {
+      id: "velvet",
+      label: "Velvet",
+      finishType: "velvet",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798441765/rex.png",
+      tintOpacity: 0.85,
+      colors: [
+        { id: "glacier", name: "Glacier Blue", hex: "#e6b065" },
+        { id: "emerald", name: "Deep Emerald", hex: "#a88780" },
+        { id: "ochre", name: "Ochre Yellow", hex: "#8f6058" },
+        { id: "sage", name: "Sage Green", hex: "#75796a" },
+      ],
+    },
+    {
+      id: "boucle",
+      label: "Bouclé",
+      finishType: "boucle",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798440772/pew.png",
+      tintOpacity: 0.95,
+      colors: [
+        { id: "pearl", name: "Pearl", hex: "#e5e3de" },
+        { id: "sand", name: "Warm Sand", hex: "#cbbba0" },
+        { id: "charcoal", name: "Charcoal", hex: "#3d3d3d" },
+      ],
+    },
+    {
+      id: "leather",
+      label: "Full-Grain Leather",
+      finishType: "leather",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798439600/kin.png",
+      tintOpacity: 0.82,
+      colors: [
+        { id: "cognac", name: "Cognac", hex: "#8b4a2b" },
+        { id: "espresso", name: "Espresso", hex: "#3b261d" },
+      ],
+    },
+  ],
 
-    // Fallback arrays (used if a color variant doesn't have its own images)
-    gallery: [],
-    showcaseImages: [],
+  // 2. Base / Wood Veneer / Travertine Stone (Direct PNG cutouts look most realistic)
+  baseMaterials: [
+    {
+      id: "veneer",
+      label: "Wood Veneer",
+      finishType: "veneer",
+      colors: [
+        { id: "default", name: "default", hex: "#4a3728", image: "/images/vip/base-walnut.png" },
+        { id: "walnut", name: "Crown-Cut Walnut", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798206326/crown-front.png" },
+        { id: "rosewood", name: "Santos Rosewood & Palisander", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798445248/ven.png" },
+        { id: "oak", name: "Smoked Vintage Oak", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798447236/ttt.png" },
+        { id: "hardwood", name: "Ultra-Thin Stain-Ready Hardwood", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798448083/woo.png" },
+        
+      ],
+    },
+    {
+      id: "travertine",
+      label: "Travertine Stone",
+      finishType: "travertine",
+      colors: [
+        { id: "ivory-trav", name: "Ivory Travertine", hex: "#d6cab6", image: "/images/vip/base-travertine.png" },
+      ],
+    },
+  ],
+
+  // 3. Metallic Rims / Trim
+  rimMaterials: [
+    {
+      id: "metal",
+      label: "Metal Trim",
+      finishType: "metal",
+      colors: [
+        { id: "brass", name: "Brushed Brass", hex: "#b8964e", image: "/images/vip/rim-brass.png" },
+        { id: "gunmetal", name: "Black Chrome", hex: "#2d3033", image: "/images/vip/rim-gunmetal.png" },
+      ],
+    },
+  ],
+
+  // 4. Pillows (Toggleable Visible/Hidden)
+  pillowMaterials: [
+    {
+      id: "pillow-velvet",
+      label: "Velvet",
+      finishType: "velvet",
+      textureMask: "/images/vip/studio-pillows-velvet-gray.png",
+      colors: [
+        { id: "rust", name: "Terracotta Rust", hex: "#9b4731" },
+        { id: "sage", name: "Sage", hex: "#7a8a76" },
+      ],
+    },
+  ],
+
+  // 5. Pillow Belts (Toggleable; auto-disables when Pillows are Hidden)
+  pillowBeltMaterials: [
+    {
+      id: "belt-leather",
+      label: "Leather Strap",
+      finishType: "leather",
+      colors: [
+        { id: "tan", name: "Saddle Tan", hex: "#8b5a2b", image: "/images/vip/belt-tan.png" },
+        { id: "onyx", name: "Onyx Black", hex: "#1c1c1c", image: "/images/vip/belt-black.png" },
+      ],
+    },
+  ],
+
+  // Multi-angle views (front cutouts never bleed onto side/interior shots)
+  views: [
+    {
+      id: "front",
+      label: "Front Elevation",
+      category: "elevation",
+      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798442030/rwa.jpg",
+      isDefault: true,
+      hotspots: [
+        { partId: "upholstery", number: 1, label: "Upholstery", x: 50, y: 50 },
+        { partId: "base", number: 2, label: "Veneer Base", x: 50, y: 78 },
+      ],
+    },
+    {
+    id: "side",
+    label: "Side Profile",
+    category: "side",
+    baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798462300/remove_pillows_from_this_sofa_637aec03.png",
+    partOverrides: {
+      upholstery: {
+        masksByMaterial: {
+          velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+          boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798461457/suu.png",
+          leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+        },
+        textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464664/sas.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
+      },
+    },
   },
+  {
+    id: "back",
+    label: "Back Profile",
+    category: "back",
+    baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464922/don_t_change_anything_cb442355.png",
+    partOverrides: {
+      upholstery: {
+        masksByMaterial: {
+          velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+          boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798467030/kng.png",
+          leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798466131/dj.png",
+        },
+        // textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798465372/ddd.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
+      },
+    },
+  },
+    {
+      id: "interior",
+      label: "Interior Context",
+      category: "interior",
+      baseImage: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base.jpg",
+      partOverrides: {
+        upholstery: {
+          textureMask: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-seat-gray.png",
+        },
+        base: {
+          optionImages: {
+            walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-walnut.png",
+            oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-oak.png",
+          },
+        },
+      },
+    },
+  ],
+
+  // 1-Click Curated Presets
+  presets: [
+    {
+      id: "milano-warm",
+      name: "Milano Warm",
+      description: "Pearl Bouclé + Smoked Walnut",
+      selections: {
+        upholstery: { materialId: "boucle", optionKey: "pearl" },
+        base: { materialId: "veneer", optionKey: "walnut" },
+        rims: { materialId: "metal", optionKey: "brass" },
+        pillows: { materialId: "pillow-velvet", optionKey: "rust" },
+      },
+      showPillows: true,
+      showPillowBelts: true,
+    },
+    {
+      id: "emerald-lounge",
+      name: "Emerald Lounge",
+      description: "Emerald Velvet + Travertine",
+      selections: {
+        upholstery: { materialId: "velvet", optionKey: "emerald" },
+        base: { materialId: "travertine", optionKey: "ivory-trav" },
+        rims: { materialId: "metal", optionKey: "gunmetal" },
+      },
+      showPillows: false,
+    },
+  ],
+
+  dimensions: {
+    metric: "W. 238 x H. 80 x D. 113 cm",
+    imperial: '93.7"w x 31.5"h x 44.5"d',
+    list: ["Width: 238 cm (93.7\")", "Height: 80 cm (31.5\")", "Depth: 113 cm (44.5\")"],
+  },
+  details:
+    "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design.",
+},
   "luxe": {
     id: "luxe",
     category: "Beds",
@@ -6028,7 +6231,7 @@ export const productsDB: Record<string, any> = {
     upholstery: [
       {
         name: "Velvet - Glacier Blue",
-        hex: "#a5835a", 
+        hex: "#ffffff", 
         image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841365/luxe-og_1.avif",
         // Thumbnail strip images for Glacier Blue
         gallery: [
@@ -6110,98 +6313,251 @@ export const productsDB: Record<string, any> = {
     gallery: [],
     showcaseImages: [],
   },
-  "nod": {
-    id: "nod",
-    category: "Beds",
-    name: "Nod",
-    type: "Soft Bed",
-    designer: "Sacha Lakic",
+  nod: {
+  id: "nod",
+  category: "Beds",
+  name: "nod",
+  type: "Soft Bed",
+  designer: "Sacha Lakic",
+  stageAspect: "aspect-[4/3]", // Match your exported frame aspect ratio so hotspots never drift
 
-    upholstery: [
-      {
-        name: "Velvet - Glacier Blue",
-        hex: "#a5835a", 
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841401/nod-og_1.avif",
-        // Thumbnail strip images for Glacier Blue
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841401/nod-og_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663148/cobalt-og_4.avif", label: "Side View", category: "angle" },
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797843892/Styling_bed_in_interior_setup_8d77a616_2K.avif", label: "Living Room", category: "interior" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797663198/avant-int_1.avif", label: "Living Room", category:"interior" },
-        ],
-        // Editorial grid images below for Glacier Blue
-        showcaseImages: [
-          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
-          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
-        ],
-      }, 
-      {
-        name: "Boucle - Pearl",
-        hex: "#9d6649",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841399/nod-green_1.avif",
-        // Thumbnail strip images for Pearl
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841399/nod-green_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432631/trops-green_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Pearl
-        showcaseImages: [
-          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
-          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
-        ],
-      },
-      {
-        name: "Velvet - Deep Emerald",
-        hex: "#645141",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841398/nod-blue_1.avif",
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841398/nod-blue_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432628/trops-blue_3.avif", label: "Back View", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1796999140/onsa-back.avif", label: "Living Room", category: "interior" },
-        ],
-        showcaseImages: [
-          { url: "/images/sofa/emerald-interior-1.jpg", caption: "Deep Emerald studio showcase" },
-        ],
-      },
-      {
-        name: "Velvet - Glacier Blue",
-        hex: "#af8a7d",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841405/nod-rose_1.avif",
-        // Thumbnail strip images for Glacier Blue
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841407/nod-rose_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432634/trops-pink_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/blue-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Glacier Blue
-        showcaseImages: [
-          { url: "/gallery/g9.jpg", caption: "Glacier Blue in open living space" },
-          { url: "/gallery/g10.jpg", caption: "Glacier Blue velvet grain" },
-        ],
-      },
-      {
-        name: "Boucle - Pearl",
-        hex: "#6b4244",
-        image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841402/nod-plum_1.avif",
-        // Thumbnail strip images for Pearl
-        gallery: [
-          { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797841403/nod-plum_2.avif", label: "Side Profile", category: "angle" },
-          // { url: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1797432637/trops-plum_3.avif", label: "Back View", category: "angle" },
-          // { url: "/images/sofa/pearl-room.jpg", label: "Living Room", category: "interior" },
-        ],
-        // Editorial grid images below for Pearl
-        showcaseImages: [
-          { url: "/images/sofa/pearl-interior-1.jpg", caption: "Pearl Boucle in sunlit lounge" },
-          { url: "/images/sofa/pearl-detail-1.jpg", caption: "Pearl Boucle weave close-up" },
-        ],
-      },
-    ],
+  // 1. Upholstery (1 grayscale mask per fabric type -> unlimited colors)
+  upholsteryMaterials: [
+    {
+      id: "velvet",
+      label: "Velvet",
+      finishType: "velvet",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798441765/rex.png",
+      tintOpacity: 0.85,
+      colors: [
+        { id: "glacier", name: "Glacier Blue", hex: "#e6b065" },
+        { id: "emerald", name: "Deep Emerald", hex: "#a88780" },
+        { id: "ochre", name: "Ochre Yellow", hex: "#8f6058" },
+        { id: "sage", name: "Sage Green", hex: "#75796a" },
+      ],
+    },
+    {
+      id: "boucle",
+      label: "Bouclé",
+      finishType: "boucle",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798440772/pew.png",
+      tintOpacity: 0.95,
+      colors: [
+        { id: "pearl", name: "Pearl", hex: "#e5e3de" },
+        { id: "sand", name: "Warm Sand", hex: "#cbbba0" },
+        { id: "charcoal", name: "Charcoal", hex: "#3d3d3d" },
+      ],
+    },
+    {
+      id: "leather",
+      label: "Full-Grain Leather",
+      finishType: "leather",
+      textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798472381/ap.png",
+      tintOpacity: 0.82,
+      colors: [
+        { id: "cognac", name: "Cognac", hex: "#8b4a2b" },
+        { id: "espresso", name: "Espresso", hex: "#3b261d" },
+        { id: "ty", name: "Espresso", hex: "#570000" },
+        { id: "hr", name: "Espresso", hex: "#00270d" },
+      ],
+    },
+  ],
 
-    // Fallback arrays (used if a color variant doesn't have its own images)
-    gallery: [],
-    showcaseImages: [],
+  // 2. Base / Wood Veneer / Travertine Stone (Direct PNG cutouts look most realistic)
+  baseMaterials: [
+    {
+      id: "veneer",
+      label: "Wood Veneer",
+      finishType: "veneer",
+      colors: [
+        // { id: "default", name: "default", hex: "#4a3728", image: "/images/vip/base-walnut.png" },
+        // { id: "walnut", name: "Crown-Cut Walnut", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798206326/crown-front.png" },
+        // { id: "rosewood", name: "Santos Rosewood & Palisander", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798445248/ven.png" },
+        // { id: "oak", name: "Smoked Vintage Oak", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798447236/ttt.png" },
+        // { id: "hardwood", name: "Ultra-Thin Stain-Ready Hardwood", hex: "#a98359", image: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798448083/woo.png" },
+        
+      ],
+    },
+    {
+      id: "travertine",
+      label: "Travertine Stone",
+      finishType: "travertine",
+      colors: [
+        { id: "ivory-trav", name: "Ivory Travertine", hex: "#d6cab6", image: "/images/vip/base-travertine.png" },
+      ],
+    },
+  ],
+
+  // 3. Metallic Rims / Trim
+  rimMaterials: [
+    {
+      id: "metal",
+      label: "Metal Trim",
+      finishType: "metal",
+      colors: [
+        { id: "brass", name: "Brushed Brass", hex: "#b8964e", image: "/images/vip/rim-brass.png" },
+        { id: "gunmetal", name: "Black Chrome", hex: "#2d3033", image: "/images/vip/rim-gunmetal.png" },
+      ],
+    },
+  ],
+
+  // 4. Pillows (Toggleable Visible/Hidden)
+  pillowMaterials: [
+    {
+      id: "pillow-velvet",
+      label: "Velvet",
+      finishType: "velvet",
+      textureMask: "/images/vip/studio-pillows-velvet-gray.png",
+      colors: [
+        { id: "rust", name: "Terracotta Rust", hex: "#9b4731" },
+        { id: "sage", name: "Sage", hex: "#7a8a76" },
+      ],
+    },
+  ],
+
+  // 5. Pillow Belts (Toggleable; auto-disables when Pillows are Hidden)
+  pillowBeltMaterials: [
+    {
+      id: "belt-leather",
+      label: "Leather Strap",
+      finishType: "leather",
+      colors: [
+        { id: "tan", name: "Saddle Tan", hex: "#8b5a2b", image: "/images/vip/belt-tan.png" },
+        { id: "onyx", name: "Onyx Black", hex: "#1c1c1c", image: "/images/vip/belt-black.png" },
+      ],
+    },
+  ],
+
+  // Multi-angle views (front cutouts never bleed onto side/interior shots)
+  views: [
+    {
+      id: "front",
+      label: "Front Elevation",
+      category: "elevation",
+      baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798471666/Create_bed_PNG_image_4b95fc37.png",
+      isDefault: true,
+      hotspots: [
+        { partId: "upholstery", number: 1, label: "Upholstery", x: 50, y: 50 },
+        { partId: "base", number: 2, label: "Veneer Base", x: 50, y: 78 },
+      ],
+    },
+    {
+    id: "side",
+    label: "Side Profile",
+    category: "side",
+    // baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798462300/remove_pillows_from_this_sofa_637aec03.png",
+    partOverrides: {
+      upholstery: {
+        // masksByMaterial: {
+        //   velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+        //   boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798461457/suu.png",
+        //   leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+        // },
+        // textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464664/sas.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
+      },
+    },
   },
+  {
+    id: "back",
+    label: "Back Profile",
+    category: "back",
+    baseImage: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798464922/don_t_change_anything_cb442355.png",
+    partOverrides: {
+      upholstery: {
+        masksByMaterial: {
+          velvet: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-seat-velvet-gray.png",
+          boucle: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798467030/kng.png",
+          leather: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798466131/dj.png",
+        },
+        // textureMask: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798460810/peo.png",
+      },
+      base: {
+        optionImages: {
+          walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-walnut.png",
+          oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-oak.png",
+          rosewood: "https://res.cloudinary.com/ltzf6tj4/image/upload/v1798465372/ddd.png",
+          default: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+          hardwood: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-base-travertine.png",
+        },
+      },
+      rims: {
+        optionImages: {
+          brass: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-brass.png",
+          gunmetal: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/side-rim-gunmetal.png",
+        },
+      },
+    },
+  },
+    {
+      id: "interior",
+      label: "Interior Context",
+      category: "interior",
+      baseImage: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base.jpg",
+      partOverrides: {
+        upholstery: {
+          textureMask: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-seat-gray.png",
+        },
+        base: {
+          optionImages: {
+            walnut: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-walnut.png",
+            oak: "/cld/<cloud>/image/upload/f_auto/q_auto:best/w_1600,c_limit/furnwalk/vip/interior-base-oak.png",
+          },
+        },
+      },
+    },
+  ],
+
+  // 1-Click Curated Presets
+  presets: [
+    {
+      id: "milano-warm",
+      name: "Milano Warm",
+      description: "Pearl Bouclé + Smoked Walnut",
+      selections: {
+        upholstery: { materialId: "boucle", optionKey: "pearl" },
+        base: { materialId: "veneer", optionKey: "walnut" },
+        rims: { materialId: "metal", optionKey: "brass" },
+        pillows: { materialId: "pillow-velvet", optionKey: "rust" },
+      },
+      showPillows: true,
+      showPillowBelts: true,
+    },
+    {
+      id: "emerald-lounge",
+      name: "Emerald Lounge",
+      description: "Emerald Velvet + Travertine",
+      selections: {
+        upholstery: { materialId: "velvet", optionKey: "emerald" },
+        base: { materialId: "travertine", optionKey: "ivory-trav" },
+        rims: { materialId: "metal", optionKey: "gunmetal" },
+      },
+      showPillows: false,
+    },
+  ],
+
+  dimensions: {
+    metric: "W. 238 x H. 80 x D. 113 cm",
+    imperial: '93.7"w x 31.5"h x 44.5"d',
+    list: ["Width: 238 cm (93.7\")", "Height: 80 cm (31.5\")", "Depth: 113 cm (44.5\")"],
+  },
+  details:
+    "Upholstered in TECHNO 2D, 3D or 4D fabric. Completely hand-made, entirely constructed with bi-density HR polyurethane foam on a solid wood frame. Exceptional comfort and bold design.",
+},
   "grizz": {
     id: "grizz",
     category: "Beds",

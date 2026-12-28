@@ -54,20 +54,22 @@ export interface HotspotDef {
 }
 
 export interface ViewPartOverride {
-  textureMask?: string;                  // Grayscale mask for THIS angle
+  textureMask?: string;    
+  masksByMaterial?: Record<string, string>;              // Grayscale mask for THIS angle
   optionImages?: Record<string, string>; // Map of option.id or option.name -> direct PNG for THIS angle
 }
 
 export interface ConfiguratorView {
   id: string;
-  label: string;       // e.g., "3/4 Studio", "Front Elevation", "Side Profile", "Interior Context"
-  category: "studio" | "elevation" | "side" | "interior";
+  label: string;
+  category: "studio" | "elevation" | "side" | "back" | "interior"; // <-- Add "back"
   baseImage: string;
-  isDefault?: boolean; // Set true on the primary angle that matches top-level masks/PNGs
-  imagesByOption?: Record<string, string>; // Fallback pre-rendered photo keyed by upholstery option id/name
+  isDefault?: boolean;
+  imagesByOption?: Record<string, string>;
   partOverrides?: Partial<Record<PartId, ViewPartOverride>>;
   hotspots?: HotspotDef[];
 }
+
 
 export interface ConfiguratorPreset {
   id: string;

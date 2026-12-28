@@ -403,6 +403,9 @@ export default function ProductDetailClient({ product }: { product: any }) {
       if (v.partOverrides) {
         Object.values(v.partOverrides).forEach((ov) => {
           if (ov?.textureMask) urls.add(ov.textureMask);
+          if (ov?.masksByMaterial) {
+            Object.values(ov.masksByMaterial).forEach((u) => u && urls.add(u));
+          }
           if (ov?.optionImages) {
             Object.values(ov.optionImages).forEach((u) => u && urls.add(u));
           }
@@ -562,10 +565,15 @@ export default function ProductDetailClient({ product }: { product: any }) {
     }
 
     // 2. View-specific grayscale mask override
-    if (override?.textureMask) {
+        // 2. View-specific grayscale mask override (checks material-specific mask first)
+    const overrideMask =
+      (group?.id ? override?.masksByMaterial?.[group.id] : undefined) ||
+      override?.textureMask;
+
+    if (overrideMask) {
       return {
         mode: "tint" as const,
-        maskSrc: override.textureMask,
+        maskSrc: overrideMask,
         hex: sel.option.hex,
         finishType: group?.finishType || "velvet",
         tintOpacity: group?.tintOpacity,
@@ -573,6 +581,7 @@ export default function ProductDetailClient({ product }: { product: any }) {
         alt: `${PART_META[partId].label} - ${sel.option.name}`,
       };
     }
+
 
     // 3. Default primary view uses top-level option.image or group.textureMask
     if (currentView.isDefault) {
@@ -688,9 +697,10 @@ export default function ProductDetailClient({ product }: { product: any }) {
               editHotspotsMode ? "cursor-crosshair" : ""
             }`}
           >
-            {/* Layer 0: Base Angle Image */}
+                        {/* Layer 0: Base Angle Image */}
             {activeBaseImage && (
               <SmoothLayer
+                key={currentView?.id || "base"} // <-- UPDATED
                 src={activeBaseImage}
                 alt={`${product.name} - ${currentView?.label || "Main View"}`}
                 className="z-0"
@@ -715,7 +725,7 @@ export default function ProductDetailClient({ product }: { product: any }) {
                 if (layer.mode === "tint") {
                   return (
                     <TintedMaterialLayer
-                      key={partId}
+                      key={`${currentView?.id}-${partId}`} // <-- UPDATED
                       maskSrc={layer.maskSrc}
                       hex={layer.hex}
                       finishType={layer.finishType}
@@ -729,13 +739,14 @@ export default function ProductDetailClient({ product }: { product: any }) {
 
                 return (
                   <SmoothLayer
-                    key={partId}
+                    key={`${currentView?.id}-${partId}`} // <-- UPDATED
                     src={layer.src}
                     alt={layer.alt}
                     className={`${Z_CLASS[partId]} transition-opacity duration-500 ${visibilityClass}`}
                   />
                 );
               })}
+
 
             {/* Optional Clickable SVG Polygons (click directly on sofa element) */}
             {!editHotspotsMode &&
